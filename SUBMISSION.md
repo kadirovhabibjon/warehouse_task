@@ -1,0 +1,21 @@
+# Submission checklist
+
+- [x] Python
+- [x] Django
+- [x] Django Rest Framework
+- [x] SQLite3 database
+- [x] Product table
+- [x] Material table
+- [x] ProductMaterial table
+- [x] Warehouse table
+- [x] Product list + quantity POST request
+- [x] Single product POST request
+- [x] Required material calculation
+- [x] Warehouse batch allocation
+- [x] Missing amount with `warehouse_id: null` and `price: null`
+- [x] Previous products reserve virtual batch remainder inside the same request
+- [x] Database `Warehouse.remainder` is never modified by calculation
+- [x] Seeded sample database
+- [x] Swagger/OpenAPI docs
+- [x] Postman collection
+- [x] Automated tests

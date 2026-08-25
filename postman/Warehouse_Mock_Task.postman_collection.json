@@ -1,0 +1,41 @@
+{
+  "info": {
+    "name": "Warehouse Mock Task API",
+    "description": "Postman collection for the Django/DRF warehouse calculation API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {"key": "base_url", "value": "http://127.0.0.1:8000"}
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {"raw": "{{base_url}}/api/health/", "host": ["{{base_url}}"], "path": ["api", "health", ""]}
+      }
+    },
+    {
+      "name": "Calculate - Task Sample",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "[\n  {\"product_code\": 238923, \"quantity\": 30},\n  {\"product_code\": 498723, \"quantity\": 20}\n]"
+        },
+        "url": {"raw": "{{base_url}}/api/warehouse/calculate/", "host": ["{{base_url}}"], "path": ["api", "warehouse", "calculate", ""]}
+      }
+    },
+    {
+      "name": "Calculate - Single Product",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"product_code\": 238923,\n  \"quantity\": 10\n}"},
+        "url": {"raw": "{{base_url}}/api/warehouse/calculate/", "host": ["{{base_url}}"], "path": ["api", "warehouse", "calculate", ""]}
+      }
+    }
+  ]
+}
